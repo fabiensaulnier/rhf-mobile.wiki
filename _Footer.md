@@ -9,7 +9,7 @@ Par e-mail : contact@rollerhockeyfrance.com
 ## Comment signaler un bug ?
 Que ce soit une erreur dans les données affichées ou une anomalie rencontrée en utilisant l'application, vous pouvez nous le signaler par e-mail : mobile@rollerhockeyfrance.com
 
-## Que faites-vous de mes informations personnelles ?
+## Collectez-vous mes informations informations personnelles ?
 Nous n'utilisons pas vos informations personnelles à des fins commerciales ou marketing. Le seul usage de vos données est propres au fonctionnement de l'application.
 
 # Compétitions
