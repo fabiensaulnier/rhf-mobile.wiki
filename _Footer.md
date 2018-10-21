@@ -1,4 +1,19 @@
+# Général
+
+## Qu'est-ce que Roller Hockey France ?
+Une présentation de Roller Hockey France est disponible ici.
+
+## Comment puis-je contacter 
+
+## Je voudrais signaler un bug
+Que ce soit une erreur dans les données affichées ou une anomalie rencontrée en utilisant l'application, vous pouvez nous le signaler par mail, à : contact@rollerhockeyfrance.com
+
+## Que faites-vous de mes informations personnelles ?
+Nous n'utilisons pas vos informations personnes à des fins commerciales ou marketing. Le seul usage de vos données est propres au fonctionnement de l'application.
+
 # Compétitions
 
 ## Pourquoi est-ce que le classement n'est pas à jour ?
 Les données affichées sont celles récupérées sur le site de la Fédération Française de Roller & Skateboard.
+
+## Je veux 
