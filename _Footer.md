@@ -6,7 +6,7 @@ Une présentation de Roller Hockey France est disponible ici.
 ## Comment puis-je contacter ?
 Par e-mail : contact@rollerhockeyfrance.com
 
-## Je voudrais signaler un bug
+## Comment signaler un bug ?
 Que ce soit une erreur dans les données affichées ou une anomalie rencontrée en utilisant l'application, vous pouvez nous le signaler par e-mail : mobile@rollerhockeyfrance.com
 
 ## Que faites-vous de mes informations personnelles ?
@@ -21,4 +21,5 @@ Les données affichées sont celles récupérées sur le site de la Fédération
 
 # Actualités
 
-# 
+## Comment devenir rédacteur ?
+Vous êtes vous aussi passionné de Roller Hockey et vous souhaitez participer à l'écriture d'actualité sur Roller Hockey France ? N'hésitez pas à nous contacter en présentation vos motivations : contact@rollerhockeyfrance.com 
