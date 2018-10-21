@@ -10,11 +10,15 @@ Par e-mail : contact@rollerhockeyfrance.com
 Que ce soit une erreur dans les données affichées ou une anomalie rencontrée en utilisant l'application, vous pouvez nous le signaler par e-mail : mobile@rollerhockeyfrance.com
 
 ## Que faites-vous de mes informations personnelles ?
-Nous n'utilisons pas vos informations personnes à des fins commerciales ou marketing. Le seul usage de vos données est propres au fonctionnement de l'application.
+Nous n'utilisons pas vos informations personnelles à des fins commerciales ou marketing. Le seul usage de vos données est propres au fonctionnement de l'application.
 
 # Compétitions
 
 ## Pourquoi est-ce que le classement n'est pas à jour ?
-Les données affichées sont celles récupérées sur le site de la Fédération Française de Roller & Skateboard.
+Les données affichées sont celles récupérées sur le site de la Fédération Française de Roller & Skateboard. 
 
-## Je veux 
+# Favoris
+
+# Actualités
+
+# 
