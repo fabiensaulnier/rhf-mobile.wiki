@@ -3,7 +3,7 @@
 ## Qu'est-ce que Roller Hockey France ?
 Une présentation de Roller Hockey France est disponible ici.
 
-## Comment puis-je contacter ?
+## Nous écrire
 Par e-mail : contact@rollerhockeyfrance.com
 
 ## Comment signaler un bug ?
