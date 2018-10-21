@@ -17,6 +17,9 @@ Nous n'utilisons pas vos informations personnelles à des fins commerciales ou m
 ## Pourquoi est-ce que le classement n'est pas à jour ?
 Les données affichées sont celles récupérées sur le site de la Fédération Française de Roller & Skateboard. 
 
+## Pourquoi manque-t-il des compétitions ?
+Nous sommes en mesure pour le moment de récupérer uniquement les résultats affichés sur le site de la Fédération Française de Roller & Skateboard. Autrement des dit des compétitions nationales et de certaines compétitions régionales dans le mesure où celles-ci sont gérées sur le site de la fédération.
+
 # Favoris
 
 # Actualités
