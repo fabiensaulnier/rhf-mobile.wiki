@@ -10,7 +10,7 @@ Par e-mail : contact@rollerhockeyfrance.com
 Que ce soit une erreur dans les données affichées ou une anomalie rencontrée en utilisant l'application, vous pouvez nous le signaler par e-mail : mobile@rollerhockeyfrance.com
 
 ## Collectez-vous mes informations informations personnelles ?
-Nous n'utilisons pas vos informations personnelles à des fins commerciales ou marketing. Le seul usage de vos données est propres au fonctionnement de l'application.
+Nous n'utilisons pas vos informations personnelles à des fins commerciales ou marketing. Le seul usage de vos données est propre au fonctionnement de l'application.
 
 # Compétitions
 
